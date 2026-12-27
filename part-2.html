@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part 2 - HTML Dasar</title>
+  <style>
+    tr,
+    th,
+    td {
+      border: 1px solid black;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <p>Logo</p>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <button>Login</button>
+  </header>
+  <main>
+    <!-- IMG Example -->
+    <section>
+      <h2>Image Kucing</h2>
+
+      <img id="orange-cat" name="orange-cat"
+        src="https://images.unsplash.com/photo-1593483316242-efb5420596ca?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        alt="Kucing Oren" width="450" height="auto" />
+      <img id="orange-cat-1" src="/assets/orange-cat.jpg" alt="product" width="450" height="auto" />
+    </section>
+
+    <!-- bagian code di bawah sengaja di commant sampai pemberitahuan lebih lanjut -->
+    <br />
+    <br />
+    <br />
+    <br />
+
+    <blockquote cite="https://www.w3schools.com/html/html_blocks.asp">
+      HTML block elements are elements that take up the full width available, with a new line before and after the
+      element. Block elements are normally displayed with a line break before and after the element.
+    </blockquote>
+
+    <section>
+      <h2>Table Example</h2>
+      <!-- Table Example -->
+      <table>
+        <caption>Data Diri</caption>
+        <colgroup>
+          <col style="background-color: red; width: 100px;" />
+          <col style="background-color: yellow; width: 100px;" />
+          <col style="background-color: blue; width: 100px;" />
+          <col style="background-color: green; width: 100px;" />
+        </colgroup>
+        <thead>
+          <tr>
+            <th>No.</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td></td>
+            <td>Anton</td>
+            <td>30</td>
+            <td rowspan="2">Laki - Laki</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Saiful</td>
+            <td>27</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Rosa</td>
+            <td>24</td>
+            <td>Perempuan</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="2">Jumlah Umur</td>
+            <td colspan="2">81</td>
+          </tr>
+        </tfoot>
+      </table>
+    </section>
+
+    <article>
+      <h2>Article Example</h2>
+      <!-- hexa -->
+      <p> &#x1F600; </p>
+      <!-- name -->
+      <p> &copy;</p>
+      <!-- decimal -->
+      <p> &#10763; </p>
+    </article>
+
+    <form>
+      <label>Name:</label>
+      <input type="text" />
+      <br />
+      <label>Email:</label>
+      <input type="email" />
+      <br />
+      <label>Email:</label>
+      <input type="radio" />
+      <br />
+      <label>Email:</label>
+      <input type="color" />
+      <br />
+      <label>Email:</label>
+      <input type="checkbox" />
+      <br />
+      <label>Email:</label>
+      <input type="file" />
+      <br />
+      <label>Email:</label>
+      <input type="range" />
+      <br />
+      <label>Emailss</label>
+      <input type="search" />
+      <br />
+      <label>Message:</label>
+      <textarea id="message"></textarea>
+      <br />
+      <select>
+        <option value="">Select Gender</option>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+      </select>
+      <button type="submit">Submit</button>
+    </form>
+
+    <figure>
+      <img src="/assets/orange-cat.jpg" alt="Kucing Oren" width="450" height="auto">
+      <figcaption>Kucing Oren</figcaption>
+    </figure>
+
+    <video width="320" height="240" controls>
+      <source src="/assets/sample-video.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+
+    <audio controls>
+      <source src="/assets/sample-audio.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+
+
+    <form>
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" autocomplete="username" required />
+      <br />
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" autocomplete="current-password" required />
+      <br />
+      <button type="submit">Login</button>
+    </form>
+
+  </main>
+  <footer>
+    <p>Copyright &copy; 2024</p>
+  </footer>
+
+
+</body>
+
+</html>
