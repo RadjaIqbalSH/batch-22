@@ -1,0 +1,35 @@
+@import url("./main-2.css");
+
+/* | At-Rule | Kegunaan |
+|---|---|
+| `@import` | Mengimpor file CSS lain |
+| `@media` | Menerapkan CSS berdasarkan kondisi perangkat atau viewport |
+| `@font-face` | Mendefinisikan custom font |
+| `@keyframes` | Mendefinisikan tahapan animasi |
+| `@supports` | Memeriksa dukungan browser terhadap fitur CSS |
+| `@container` | Menerapkan CSS berdasarkan kondisi container |
+| `@layer` | Mengatur urutan prioritas kelompok CSS |
+| `@property` | Mendefinisikan tipe data dan perilaku CSS variable |
+| `@scope` | Membatasi area penerapan selector CSS |
+| `@page` | Mengatur tampilan halaman saat dicetak |
+| `@charset` | Menentukan encoding file CSS |
+| `@namespace` | Mendefinisikan namespace untuk selector | */
+
+.kotak {
+	width: 100px;
+	height: 100px;
+	background-color: red;
+}
+
+.description {
+	/* css text */
+	color: red;
+	text-decoration: underline;
+	text-align: center;
+	letter-spacing: 5px;
+	/* css font */
+	font-size: 24px;
+	font-weight: 800;
+	font-style: normal;
+	font-family: Arial, sans-serif;
+}
